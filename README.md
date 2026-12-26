@@ -12,6 +12,12 @@ What I focused on:
 - **Not using accuracy.** A model that says "never fraud" is 99.8% accurate. I used PR-AUC, precision@k and a money-based cost instead.
 - **Choosing the threshold by cost, not 0.5.** Every alert costs analyst time (I assumed €5 per review), and every missed fraud costs its amount. I picked the threshold with the lowest total cost on the validation set.
 
+## How it works
+
+[![Animated 3D diagram of how FraudWatch works](docs/how-it-works-3d.webp)](https://suryanshu24052006.github.io/Suryanshu24052006/#fraudwatch)
+
+<sub>Click the diagram to rotate it in 3D.</sub>
+
 ## Results (test set: last ~8 hours, 56,962 transactions, 75 frauds)
 
 | model | PR-AUC | ROC-AUC | precision@100 | recall at 80% precision |
